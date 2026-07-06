@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "judgesort"
+version = "0.1.0"
+description = "Budget-aware active ranking for LLM-as-judge pairwise comparisons"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.24", "matplotlib>=3.6"]
+
+[tool.setuptools.packages.find]
+include = ["judgesort*"]
